@@ -1,6 +1,6 @@
 # Muv-Luv-photonmelodies-steam-restore-patch-cn
 
-Muv-Luv-photonmelodies（光子旋律）steam版的删减剧情的中文补丁
+Muv-Luv-photonmelodies（光子旋律）steam版的删减剧情的中文补丁  
 基于RepressedAlliance/AgeReVerse 光子旋律BETA 0.1.2版本制作  
 借助Take00C/Altered-Fable-Restore 项目完成
 
