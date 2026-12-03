@@ -1,5 +1,6 @@
 # Muv-Luv-photonmelodies-steam-restore-patch-cn
 
+Muv-Luv-photonmelodies（光子旋律）steam版的删减剧情的中文补丁
 基于RepressedAlliance/AgeReVerse 光子旋律BETA 0.1.2版本制作  
 借助Take00C/Altered-Fable-Restore 项目完成
 
@@ -7,3 +8,8 @@
 
 1.下载安装 https://github.com/RepressedAlliance/AgeReVerse/releases/tag/pm-BETA-0.1.2 汉化补丁  
 2.下载压缩包，解压内容覆盖游戏根目录文件
+
+## 关于汉化
+
+添加剧情没使用任何已有翻译版本，使用本地 sakura-14b-qwen3-v1.5-iq4xs.gguf 翻译  
+未经校对润色，仅供参考
